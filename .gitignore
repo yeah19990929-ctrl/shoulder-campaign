@@ -1,0 +1,5 @@
+# 내부용 — 웹에 올리지 않음
+tools/
+*.cmd
+assets/원본_제안서.pptx
+assets/backup/

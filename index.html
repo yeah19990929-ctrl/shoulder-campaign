@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자생 어깨펴요 캠페인 · 주간 기업 발굴 & 맞춤 제안서</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+  :root{
+    --bg:#141318; --panel:#1D1C23; --panel2:#25242C; --line:#33313C; --line2:#3F3D49;
+    --ink:#F3F2F6; --sub:#A6A3B2; --mute:#6F6C7B;
+    --pink:#3B6EF5; --pink2:#82A8FF; --pink-bg:rgba(59,110,245,.15); --pink-line:rgba(59,110,245,.5);
+    --ok:#5FD3A0; --ok-bg:rgba(95,211,160,.12); --warn:#F2B35E; --warn-bg:rgba(242,179,94,.12);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.6;word-break:keep-all}
+  a{color:var(--pink2)}
+  button{font-family:inherit;cursor:pointer}
+  ::selection{background:var(--pink);color:#fff}
+  /* header (hero) */
+  header{background:linear-gradient(180deg,#2457E6 0%,#163A8F 26%,#161D33 60%,var(--bg) 100%);color:#fff;position:relative}
+  .hwrap{max-width:1240px;margin:0 auto;padding:22px 28px 0}
+  .htop{display:flex;align-items:center;gap:14px}
+  .logo{height:20px;filter:brightness(0) invert(1);opacity:.95}
+  .weeksel{margin-left:auto;display:flex;align-items:center;gap:8px;color:#D3DDF5;font-size:12px}
+  .weeksel select{background:rgba(20,19,24,.55);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-family:inherit;font-size:13px}
+  .hero{text-align:center;padding:46px 0 34px}
+  .htitle{font-size:32px;font-weight:800;margin:0;letter-spacing:-.02em;line-height:1.35}
+  .htitle em{font-style:normal;color:#fff}
+  .hen{color:#C9D6F2;font-size:13px;margin-top:10px;letter-spacing:.01em}
+  .hsub{color:#C3CBDD;font-size:13px;margin-top:4px}
+  .pbar{width:96px;height:4px;border-radius:4px;background:var(--pink2);margin:22px auto 0;box-shadow:0 0 18px rgba(130,168,255,.6)}
+  nav{display:flex;gap:8px;justify-content:center;padding-bottom:26px}
+  nav button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#D9D3DF;padding:9px 22px;font-size:14px;font-weight:600;border-radius:999px;transition:.2s}
+  nav button:hover{border-color:var(--pink-line)}
+  nav button.on{background:var(--pink);border-color:var(--pink);color:#fff;box-shadow:0 6px 20px rgba(59,110,245,.35)}
+  main{max-width:1240px;margin:0 auto;padding:18px 28px 70px}
+  .tab{display:none}.tab.on{display:block}
+  /* section heading like reference */
+  .shead{display:flex;align-items:flex-end;gap:14px;margin:6px 0 18px}
+  .eyebrow{color:var(--pink2);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  h2{font-size:24px;margin:0;font-weight:800;letter-spacing:-.01em}
+  h3{font-size:16px;margin:0 0 10px;font-weight:700}
+  .lead{color:var(--sub);margin:8px 0 22px;font-size:13.5px}
+  .vline{width:1px;height:40px;background:linear-gradient(var(--line2),transparent);margin:0 auto 18px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:12px;margin-bottom:16px}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;position:relative;overflow:hidden}
+  .kpi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--pink)}
+  .kpi .k{color:var(--sub);font-size:12px}
+  .kpi .v{font-size:28px;font-weight:800;color:#fff;margin-top:2px}
+  .kpi .v small{font-size:13px;font-weight:600;color:var(--sub);margin-left:3px}
+  .notice{background:var(--pink-bg);border:1px solid var(--pink-line);color:#CFDBFA;border-radius:12px;padding:12px 16px;font-size:13px;margin-bottom:18px}
+  .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+  .seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .seg button{border:none;background:none;padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;color:var(--sub)}
+  .seg button.on{background:var(--pink);color:#fff}
+  .toolbar input,.toolbar select{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-family:inherit;font-size:13px;background:var(--panel);color:var(--ink)}
+  .toolbar input::placeholder{color:var(--mute)}
+  .btn{border:1px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:600;transition:.15s}
+  .btn:hover{border-color:var(--pink-line);color:#fff}
+  .btn.pri{background:var(--pink);color:#fff;border-color:var(--pink)}
+  .btn.pri:hover{background:var(--pink2);border-color:var(--pink2)}
+  .btn.gold{background:transparent;color:var(--pink2);border-color:var(--pink)}
+  .btn.gold:hover{background:var(--pink);color:#fff}
+  .btn.sm{padding:5px 12px;font-size:12px}
+  .spacer{flex:1}
+  .group{margin-bottom:26px}
+  .ghead{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+  .ghead h3{margin:0}
+  .ghead .num{width:24px;height:24px;border-radius:50%;background:var(--pink);color:#fff;font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 12px rgba(59,110,245,.5)}
+  .ghead .num.off{background:var(--panel2);color:var(--mute);box-shadow:none}
+  .ghead .cnt{color:var(--sub);font-size:12px}
+  table{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  th{background:var(--panel2);color:var(--sub);font-size:12px;font-weight:600;text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+  td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px}
+  tr:last-child td{border-bottom:none}
+  tr:hover td{background:rgba(255,255,255,.015)}
+  .cname{font-weight:700;font-size:14.5px;color:#fff}
+  .meta{color:var(--sub);font-size:12px;margin-top:2px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;margin-right:4px;white-space:nowrap}
+  .t-용역{background:rgba(120,160,255,.14);color:#9DBBFF}.t-채용{background:rgba(95,211,160,.13);color:#7FE0B5}
+  .t-예산·준공{background:rgba(242,179,94,.13);color:#F4C27F}.t-인증{background:rgba(190,140,255,.15);color:#CBA6FF}
+  .hubtag{background:var(--pink-bg);color:var(--pink2)}
+  .extra{background:rgba(255,255,255,.07);color:#D8D3DE}
+  .src{font-size:12px;color:var(--pink2);text-decoration:none;border-bottom:1px dotted var(--pink-line)}
+  .ct div{font-size:12.5px}
+  .ct .dept{font-weight:600;color:#E6E3EC}
+  .ver{font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:999px}
+  .ver.y{background:var(--ok-bg);color:var(--ok)}.ver.n{background:var(--warn-bg);color:var(--warn)}
+  .st{border:1px solid var(--line2);border-radius:999px;padding:5px 10px;font-family:inherit;font-size:12px;background:var(--panel2);color:var(--ink)}
+  .st.s1{border-color:var(--pink-line);color:var(--pink2)}.st.s2{border-color:rgba(95,211,160,.5);color:var(--ok)}.st.s3{color:var(--mute)}
+  .prev{font-size:11px;color:var(--warn);font-weight:600;margin-top:4px}
+  /* proposal */
+  .pgrid{display:grid;grid-template-columns:360px 1fr;gap:20px;align-items:start}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:12px;font-weight:600;color:var(--sub);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;border:1px solid var(--line2);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:14px;background:var(--panel2);color:var(--ink)}
+  .field input:focus,.field select:focus,.field textarea:focus,.toolbar input:focus{outline:none;border-color:var(--pink)}
+  .field textarea{min-height:260px;font-size:13px;line-height:1.65}
+  .cover{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0F1E3D url(assets/slides/s1.png) center/cover;box-shadow:0 10px 40px rgba(0,0,0,.45);border:1px solid var(--line)}
+  .cover .to{position:absolute;left:6.1%;top:81.8%;color:#C9A46A;font-weight:700;font-size:clamp(12px,2.1vw,26px)}
+  .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+  .thumbs figure{margin:0;position:relative}
+  .thumbs img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+  .thumbs figcaption{font-size:11px;color:var(--sub);margin-top:4px}
+  .thumbs .chg{position:absolute;top:6px;right:6px;background:var(--pink);color:#fff;font-size:10px;font-weight:700;padding:1px 8px;border-radius:999px}
+  .changes{margin:12px 0 0;padding:0;list-style:none}
+  .changes li{font-size:13px;padding:9px 0;border-bottom:1px dashed var(--line);color:#DAD6E1}
+  .changes li span.s{color:var(--mute);font-size:11px;margin-right:8px}
+  mark{background:var(--pink-bg);color:var(--pink2);font-weight:700;padding:0 3px;border-radius:4px}
+  .row{display:flex;gap:8px;flex-wrap:wrap}
+  .howto{margin-top:18px;font-size:12.5px;color:var(--sub)}
+  .howto b{color:#E6E3EC}
+  .howto code{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--pink2);font-size:12px}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--pink);color:#fff;padding:10px 20px;border-radius:999px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:50;box-shadow:0 8px 24px rgba(59,110,245,.4)}
+  .toast.on{opacity:1}
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(8,7,10,.7);display:none;align-items:center;justify-content:center;z-index:40}
+  .modal.on{display:flex}
+  .mbox{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;width:420px;max-width:92vw}
+  .mbox .row{justify-content:flex-end;margin-top:6px}
+  @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.pgrid{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(2,1fr)}.htitle{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div class="htop">
+      <img class="logo" src="assets/logo.png" alt="자생한방병원">
+      <div class="weeksel">주차 <select id="weekSel"></select></div>
+    </div>
+    <div class="hero">
+      <p class="htitle"><em>자생 어깨펴요 캠페인</em><br>기업 발굴 · 맞춤 제안서</p>
+      <div class="hen">Weekly Partner Discovery &amp; Tailored Proposal</div>
+      <div class="hsub">매주 월요일 · 전국 자생한방병원·한의원 21곳 · 주 21곳 발굴</div>
+      <div class="pbar"></div>
+    </div>
+    <nav>
+      <button data-tab="list" class="on">이번 주 리스트</button>
+      <button data-tab="prop">맞춤 제안서</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ========== 이번 주 리스트 ========== -->
+  <section class="tab on" id="tab-list">
+    <div class="eyebrow">This Week</div>
+    <h2 id="listTitle" style="margin-bottom:18px">이번 주 대상 기업</h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="notice" id="weekNote"></div>
+    <div class="toolbar">
+      <div class="seg" id="viewSeg"><button data-v="hub" class="on">병원별</button><button data-v="issue">이슈별</button></div>
+      <input id="q" placeholder="기업명·이슈 검색" style="width:200px">
+      <select id="stF"><option value="">연락 상태 전체</option><option value="0">미연락</option><option value="1">제안서 발송</option><option value="2">회신·협의 중</option><option value="3">보류</option></select>
+      <span class="spacer"></span>
+      <button class="btn" id="csvBtn">엑셀(CSV) 내보내기</button>
+      <button class="btn gold" id="bulkBtn">제안서 일괄 다운로드</button>
+    </div>
+    <div id="groups"></div>
+  </section>
+
+  <!-- ========== 맞춤 제안서 ========== -->
+  <section class="tab" id="tab-prop">
+    <div class="eyebrow">Tailored Proposal</div>
+    <h2>기업명만 바꿔서 바로 보내기</h2>
+    <p class="lead">원본 PPT의 ‘귀 기관’이 선택한 기업명으로 바뀌고(조사 을/를·이/가·과/와 자동), 표지에 ‘○○ 귀중’이 들어갑니다. 디자인은 원본 그대로입니다.</p>
+    <div class="pgrid">
+      <div class="card">
+        <div class="field"><label>이번 주 리스트에서 선택</label><select id="pSel"></select></div>
+        <div class="field"><label>제안서에 넣을 기업명 (직접 수정 가능)</label><input id="pName" placeholder="예: 한솔제지"></div>
+        <div class="row" style="margin-bottom:18px">
+          <button class="btn pri" id="dlBtn">PPT 다운로드</button>
+          <button class="btn" id="mailBtn">메일 쓰기</button>
+          <button class="btn" id="copyBtn">메일 본문 복사</button>
+        </div>
+        <div class="field"><label>메일 제목</label><input id="mSubj"></div>
+        <div class="field"><label>메일 본문 (자유롭게 수정)</label><textarea id="mBody"></textarea></div>
+      </div>
+      <div>
+        <div class="cover"><div class="to" id="coverTo">○○ 귀중</div></div>
+        <h3 style="margin-top:18px">바뀌는 문장</h3>
+        <ul class="changes" id="changes"></ul>
+        <div class="thumbs" id="thumbs"></div>
+        <div class="card howto">
+          <h3>원본 제안서 바꾸기</h3>
+          수정한 PPT 파일을 사이트 폴더의 <code>제안서_원본_교체.cmd</code> 위로 끌어다 놓으면 끝입니다. 이후 만드는 제안서와 미리보기가 모두 새 원본으로 바뀝니다.<br>
+          <b>지켜 주세요</b> — 기업명이 들어갈 자리는 원본에 <code>귀 기관</code>이라고 적어 두고, 표지의 <code>제안서</code> 글자는 남겨 두세요(그 아래에 ‘○○ 귀중’이 붙습니다).
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal">
+  <div class="mbox">
+    <h3 id="mTitle">연락처 편집</h3>
+    <div class="field"><label>부서</label><input id="eDept"></div>
+    <div class="field"><label>담당자 (이름·직함)</label><input id="ePerson"></div>
+    <div class="field"><label>전화</label><input id="ePhone"></div>
+    <div class="field"><label>이메일</label><input id="eEmail"></div>
+    <div class="field"><label>메모</label><input id="eNote"></div>
+    <div class="row"><button class="btn" id="eCancel">취소</button><button class="btn pri" id="eSave">저장</button></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="data/weeks.js"></script>
+<script src="assets/deck.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const HUBS = ["강남","광주","노원","대구","대전","목동","보라매","부산","부천","분당","수원","안산","울산","인천","일산","잠실","창원","천안","청주","평촌","해운대"];
+const CLINICS = ["평촌"]; // 한의원
+const hubName = k => k + (CLINICS.includes(k) ? "자생한의원" : "자생한방병원");
+const ISSUES = ["용역","채용","예산·준공","인증"];
+const STATUS = ["미연락","제안서 발송","회신·협의 중","보류"];
+const SENDER = { team:"자생한방병원 홍보팀", name:"전상현 팀장", tel:"02-750-1572", mail:"jsangh@jsd1.co.kr" };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let W = WEEKS[0], view = "hub";
+
+function toast(m){ const t=$("#toast"); t.textContent=m; t.classList.add("on"); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove("on"),1800); }
+
+/* ---- storage: 연락 상태는 기업 단위(주차 무관)로 저장 → 다음 주에도 '이전 연락' 표시 ---- */
+const LS = { get(k){ try{ return localStorage.getItem(k); }catch{ return null; } }, set(k,v){ try{ localStorage.setItem(k,v); }catch{} } };
+const getStatus = id => +(LS.get("ap_status_"+id) || 0);
+const setStatus = (id,v) => { LS.set("ap_status_"+id, v); LS.set("ap_status_at_"+id, W.week); };
+function getContact(c){
+  const o = JSON.parse(LS.get("ap_contact_"+c.id) || "null");
+  return Object.assign({person:""}, c.contact, o || {}, o ? {verified: !!(o.phone||o.email) || c.contact.verified} : {});
+}
+
+/* ---- 조사 처리 ---- */
+function batchim(word){
+  const ch = word.trim().slice(-1), code = ch.charCodeAt(0);
+  if (code >= 0xAC00 && code <= 0xD7A3) return (code - 0xAC00) % 28 !== 0;
+  if (/[0-9]/.test(ch)) return "0136789".includes(ch);
+  if (/[a-z]/i.test(ch)) return /[lmnr]/i.test(ch);
+  return false;
+}
+function josa(name, p){
+  const b = batchim(name);
+  return ({ "을": b?"을":"를", "이": b?"이":"가", "과": b?"과":"와", "의":"의", "":"" })[p ?? ""];
+}
+const cleanName = n => n.replace(/\s*\(.*?\)\s*/g," ").trim();
+const applyName = (txt, name) => txt.replace(/귀 기관(을|이|과|의)?/g, (_, p) => name + josa(name, p));
+
+/* ================= 리스트 ================= */
+function renderWeekSel(){
+  $("#weekSel").innerHTML = WEEKS.map((w,i)=>`<option value="${i}">${esc(w.label)}</option>`).join("");
+  $("#weekSel").onchange = e => { W = WEEKS[+e.target.value]; renderAll(); };
+}
+function renderKpis(){
+  const cs = W.companies;
+  const ver = cs.filter(c=>getContact(c).verified).length;
+  $("#kpis").innerHTML = [
+    ["이번 주 발굴", cs.length, "곳"], ["연락처 확인", ver, `/ ${cs.length}`]
+  ].map(([k,v,u])=>`<div class="kpi"><div class="k">${k}</div><div class="v">${v}<small>${u}</small></div></div>`).join("");
+  $("#listTitle").textContent = `이번 주 대상 기업 ${cs.length}곳`;
+  $("#bulkBtn").textContent = `제안서 ${cs.length}개 일괄 다운로드`;
+  $("#weekNote").textContent = W.note || "";
+  $("#weekNote").style.display = W.note ? "" : "none";
+}
+function row(c){
+  const ct = getContact(c), st = getStatus(c.id), at = LS.get("ap_status_at_"+c.id);
+  const prevNote = st>0 && at && at!==W.week ? `<div class="prev">이전 주(${at}) 연락 이력 — 새 이슈 확인 후 재연락</div>` : "";
+  return `<tr>
+    <td style="width:22%"><div class="cname">${esc(c.name)}</div>
+      <div class="meta">${esc(c.type)} · ${esc(c.employees)}</div>
+      <div class="meta">${esc(c.jobs)}</div></td>
+    <td style="width:34%">
+      <span class="tag ${view==="hub"?"t-"+c.issueType:"hubtag"}">${esc(view==="hub"?c.issueType:c.hub)}</span>${c.relaxed?`<span class="tag extra">기준완화 ${c.relaxed}명</span>`:""}
+      <div style="margin-top:6px">${esc(c.issue)}</div>
+      <a class="src" href="${esc(c.source)}" target="_blank" rel="noopener">출처 보기 ↗</a></td>
+    <td class="ct" style="width:24%">
+      <div class="dept">${esc(ct.dept)} ${ct.verified?'<span class="ver y">확인</span>':'<span class="ver n">확인 필요</span>'}</div>
+      ${ct.person?`<div>${esc(ct.person)}</div>`:""}
+      <div>☎ ${ct.phone?esc(ct.phone):'<span style="color:var(--mute)">미확보</span>'}</div>
+      <div>✉ ${ct.email?esc(ct.email):'<span style="color:var(--mute)">미확보</span>'}</div>
+      <div class="meta">${esc(ct.note)}</div>
+      <button class="btn sm" style="margin-top:6px" onclick="editContact('${c.id}')">연락처 입력</button></td>
+    <td style="width:20%">
+      <select class="st s${st}" onchange="setStatus('${c.id}',this.value);renderAll()">${STATUS.map((s,i)=>`<option value="${i}" ${i===st?"selected":""}>${s}</option>`).join("")}</select>
+      ${prevNote}
+      <div class="row" style="margin-top:8px">
+        <button class="btn sm pri" onclick="downloadOne('${c.id}')">PPT</button>
+        <button class="btn sm" onclick="openProposal('${c.id}')">제안서·메일</button></div></td>
+  </tr>`;
+}
+function renderGroups(){
+  const q = $("#q").value.trim(), stf = $("#stF").value;
+  const cs = W.companies.filter(c =>
+    (!q || (c.name+c.issue+c.hub).includes(q)) && (stf==="" || getStatus(c.id)===+stf));
+  const keys = view==="hub" ? HUBS : ISSUES;
+  let gi = 0;
+  const html = keys.map(k => {
+    const list = cs.filter(c => (view==="hub"?c.hub:c.issueType)===k);
+    const empty = view==="hub" && (W.emptyHubs||[]).includes(k);
+    if (!list.length && !empty) return "";
+    const num = `<span class="num${list.length?"":" off"}">${++gi}</span>`;
+    const title = view==="hub" ? (k==="강남"?"강남자생한방병원 (본원)":hubName(k)) : ({"용역":"용역 공고","채용":"보건관리자·산업간호사 채용","예산·준공":"예산 증액·공장/물류센터 준공","인증":"건강친화·우수사업장 인증"})[k];
+    if (!list.length) return `<div class="group"><div class="ghead">${num}<h3 style="color:var(--mute)">${title}</h3><span class="cnt">이번 주 해당 없음 — 몫을 다른 자생한방병원으로 이월</span></div></div>`;
+    return `<div class="group"><div class="ghead">${num}<h3>${title}</h3><span class="cnt">${list.length}곳</span></div>
+      <table><tr><th>기업</th><th>이번 주 이슈</th><th>연락처 (보건·홍보)</th><th>상태 · 제안서</th></tr>${list.map(row).join("")}</table></div>`;
+  }).join("");
+  $("#groups").innerHTML = html || '<div class="card">조건에 맞는 기업이 없습니다.</div>';
+}
+
+/* ---- 연락처 편집 ---- */
+let editing = null;
+function editContact(id){
+  editing = W.companies.find(c=>c.id===id); const ct = getContact(editing);
+  $("#mTitle").textContent = editing.name + " 연락처";
+  $("#eDept").value=ct.dept||""; $("#ePerson").value=ct.person||""; $("#ePhone").value=ct.phone||""; $("#eEmail").value=ct.email||""; $("#eNote").value=ct.note||"";
+  $("#modal").classList.add("on");
+}
+$("#eCancel").onclick = () => $("#modal").classList.remove("on");
+$("#eSave").onclick = () => {
+  LS.set("ap_contact_"+editing.id, JSON.stringify({dept:$("#eDept").value, person:$("#ePerson").value, phone:$("#ePhone").value, email:$("#eEmail").value, note:$("#eNote").value}));
+  $("#modal").classList.remove("on"); renderAll(); toast("연락처를 저장했습니다");
+};
+
+/* ---- CSV ---- */
+$("#csvBtn").onclick = () => {
+  const head = ["주차","병원","기업","유형","규모","부담 직무","이슈 유형","신호","이번 주 이슈","출처","연락 부서","담당자","전화","이메일","연락처 확인","연락 상태"];
+  const rows = W.companies.map(c => { const ct=getContact(c); return [W.week,c.hub,c.name,c.type,c.employees,c.jobs,c.issueType,c.signal,c.issue,c.source,ct.dept,ct.person,ct.phone,ct.email,ct.verified?"확인":"확인 필요",STATUS[getStatus(c.id)]]; });
+  const csv = "﻿" + [head,...rows].map(r=>r.map(v=>`"${String(v??"").replace(/"/g,'""')}"`).join(",")).join("\r\n");
+  save(new Blob([csv],{type:"text/csv"}), `어깨펴요_기업리스트_${W.week}.csv`);
+};
+
+/* ================= 제안서 생성 ================= */
+let deckBuf = null;
+function deckBytes(){
+  if (!deckBuf){ const bin = atob(window.DECK_B64); deckBuf = new Uint8Array(bin.length); for (let i=0;i<bin.length;i++) deckBuf[i]=bin.charCodeAt(i); }
+  return deckBuf;
+}
+const xmlEsc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+async function buildPptx(name){
+  if (!window.JSZip) throw new Error("JSZip을 불러오지 못했습니다 (인터넷 연결 확인)");
+  const zip = await JSZip.loadAsync(deckBytes());
+  const files = Object.keys(zip.files).filter(f => /^ppt\/slides\/slide\d+\.xml$/.test(f));
+  for (const f of files){
+    let x = await zip.file(f).async("string");
+    x = x.replace(/<a:t>([^<]*)<\/a:t>/g, (m, t) => "<a:t>" + applyName(t, xmlEsc(name)) + "</a:t>");
+    if (f === "ppt/slides/slide1.xml"){
+      x = x.replace(/(<a:p>(?:(?!<\/a:p>)[\s\S])*?<a:t>제안서<\/a:t>(?:(?!<\/a:p>)[\s\S])*?<\/a:p>)/,
+        `$1<a:p><a:pPr marL="0" indent="0"><a:spcBef><a:spcPts val="1800"/></a:spcBef><a:buNone/></a:pPr><a:r><a:rPr lang="ko-KR" altLang="en-US" sz="2200" b="1" dirty="0"><a:solidFill><a:srgbClr val="C9A46A"/></a:solidFill></a:rPr><a:t>${xmlEsc(name)} 귀중</a:t></a:r></a:p>`);
+    }
+    zip.file(f, x);
+  }
+  return zip.generateAsync({type:"blob", mimeType:"application/vnd.openxmlformats-officedocument.presentationml.presentation", compression:"DEFLATE"});
+}
+const fileName = name => `2027 자생 어깨펴요 캠페인 제안서_${name.replace(/[\\/:*?"<>|]/g,"")}.pptx`;
+let DL = null;
+if (window.claude && claude.use) claude.use("downloads").then(d => { DL = d; }).catch(()=>{});
+async function save(blob, fn){
+  if (DL) {
+    try { await DL.save({filename: fn, data: blob}); return true; }
+    catch(e){ toast(e && e.code==="declined" ? "다운로드를 취소했습니다" : "이 화면에서는 저장할 수 없습니다 ("+(e&&e.code||"오류")+")"); return false; }
+  }
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=fn; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1500); return true;
+}
+async function downloadOne(id){
+  const c = W.companies.find(c=>c.id===id), name = cleanName(c.name);
+  try { if (await save(await buildPptx(name), fileName(name))) toast(name+" 제안서를 내려받았습니다"); } catch(e){ toast(e.message); }
+}
+$("#bulkBtn").onclick = async () => {
+  try {
+    toast(W.companies.length+"개 제안서를 만드는 중…");
+    const out = new JSZip();
+    for (const c of W.companies){ const n = cleanName(c.name); out.file(fileName(n), await buildPptx(n)); }
+    if (await save(await out.generateAsync({type:"blob"}), `어깨펴요_맞춤제안서_${W.week}.zip`)) toast("ZIP 다운로드를 시작했습니다");
+  } catch(e){ toast(e.message); }
+};
+
+/* 미리보기용: 원본 PPT를 직접 읽어 ‘귀 기관’ 문장과 슬라이드 목록을 만든다 (원본을 바꾸면 자동 반영) */
+let SENTENCES = [], SLIDES = [];
+async function scanDeck(){
+  if (!window.JSZip) return;
+  const zip = await JSZip.loadAsync(deckBytes());
+  const pres = await zip.file("ppt/presentation.xml").async("string");
+  const rels = await zip.file("ppt/_rels/presentation.xml.rels").async("string");
+  const target = {}; for (const m of rels.matchAll(/<Relationship\b[^>]*>/g)){ const id=/Id="([^"]+)"/.exec(m[0]), t=/Target="([^"]+)"/.exec(m[0]); if(id&&t) target[id[1]]=t[1]; }
+  const order = [...pres.matchAll(/<p:sldId\b[^>]*r:id="([^"]+)"/g)].map(m => "ppt/" + target[m[1]].replace(/^\/?ppt\//,""));
+  SENTENCES = []; SLIDES = [];
+  for (let i=0;i<order.length;i++){
+    const f = zip.file(order[i]); if (!f) continue;
+    const x = await f.async("string");
+    const paras = [...x.matchAll(/<a:p>[\s\S]*?<\/a:p>/g)].map(p => [...p[0].matchAll(/<a:t>([^<]*)<\/a:t>/g)].map(t=>t[1]).join("")).filter(Boolean);
+    const title = (paras[0] || "").replace(/&amp;/g,"&").slice(0,18);
+    SLIDES.push(title);
+    if (i===0 && /<a:t>제안서<\/a:t>/.test(x)) SENTENCES.push([1, title, "(추가) 귀 기관 귀중"]);
+    paras.filter(p => p.includes("귀 기관")).forEach(p => SENTENCES.push([i+1, title, p.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">")]));
+  }
+}
+
+function mailText(c, name){
+  const subj = `[자생한방병원] 2027 ‘자생 어깨펴요 캠페인’ 동행 파트너 제안 – ${name}`;
+  const hook = c ? `\n${c.issue.split(" — ")[0].split(". ")[0]} 소식을 접하고, ${c.hook} 방안을 함께 고민해 보고 싶어 연락드립니다.\n` : "\n";
+  const body =
+`안녕하십니까, ${name} 담당자님.
+${SENDER.team} ${SENDER.name}입니다.
+${hook}
+자생한방병원은 2027년 ‘자생 어깨펴요 캠페인’의 동행 파트너로 ${name}${josa(name,"을")} 모시고, 1년간 구성원의 척추·관절 건강을 함께 지키고자 합니다.
+
+■ 무엇을 — 자생 의료진이 직접 방문하는 건강강좌 · 스트레칭 클래스 · 건강 상담
+■ 어떻게 — MOU 체결 후 1년간, 분기별 정기 프로그램 운영
+■ 얻는 것 — 구성원 건강관리, 협력 의료기관 지정 및 구성원·가족 진료 혜택, 협약·성과 보도 시 기관명 노출
+■ 준비하실 것 — 강좌·상담 장소, 구성원 안내, 사전 설문 배포 협조
+
+자세한 내용은 첨부한 제안서를 확인해 주시기 바랍니다.
+참여 의사와 구성원 규모, 희망 프로그램을 회신해 주시면 실무 협의 일정을 잡겠습니다.
+
+감사합니다.
+
+${SENDER.team} ${SENDER.name}
+T. ${SENDER.tel} | E. ${SENDER.mail}
+(06110) 서울시 강남구 강남대로 536`;
+  return {subj, body};
+}
+let curC = null;
+function renderProposal(){
+  const name = $("#pName").value.trim() || "○○";
+  $("#coverTo").textContent = name + " 귀중";
+  $("#changes").innerHTML = SENTENCES.map(([n,t,s]) =>
+    `<li><span class="s">${n}p · ${t}</span>${esc(s).replace(/귀 기관(을|이|과|의)?/g,(_,p)=>`<mark>${esc(name)+josa(name,p)}</mark>`)}</li>`).join("");
+  const m = mailText(curC && cleanName(curC.name)===name ? curC : null, name);
+  $("#mSubj").value = m.subj; $("#mBody").value = m.body;
+}
+function renderPropSel(){
+  $("#pSel").innerHTML = `<option value="">— 직접 입력 —</option>` + W.companies.map(c=>`<option value="${c.id}">[${c.hub}] ${esc(c.name)}</option>`).join("");
+}
+$("#pSel").onchange = e => { curC = W.companies.find(c=>c.id===e.target.value) || null; if (curC) $("#pName").value = cleanName(curC.name); renderProposal(); };
+$("#pName").oninput = renderProposal;
+$("#dlBtn").onclick = async () => { const n=$("#pName").value.trim(); if(!n) return toast("기업명을 입력하세요"); try{ if (await save(await buildPptx(n), fileName(n))) toast(n+" 제안서를 내려받았습니다"); }catch(e){ toast(e.message); } };
+$("#copyBtn").onclick = async () => {
+  const t = $("#mSubj").value + "\n\n" + $("#mBody").value;
+  try { await navigator.clipboard.writeText(t); } catch { const ta=document.createElement("textarea"); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  toast("메일 제목·본문을 복사했습니다");
+};
+$("#mailBtn").onclick = () => {
+  toast("메일 앱이 열리지 않으면 ‘메일 본문 복사’를 눌러 붙여넣어 주세요");
+  const to = curC ? (getContact(curC).email||"") : "";
+  location.href = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent($("#mSubj").value)}&body=${encodeURIComponent($("#mBody").value + "\n\n※ 제안서(PPT)를 첨부해 주세요.")}`;
+};
+function openProposal(id){
+  document.querySelector('nav button[data-tab="prop"]').click();
+  $("#pSel").value = id; $("#pSel").onchange({target:$("#pSel")});
+  window.scrollTo(0,0);
+}
+
+/* ================= 공통 ================= */
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on", x===b));
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on", t.id==="tab-"+b.dataset.tab));
+});
+document.querySelectorAll("#viewSeg button").forEach(b => b.onclick = () => {
+  view = b.dataset.v; document.querySelectorAll("#viewSeg button").forEach(x=>x.classList.toggle("on",x===b)); renderGroups();
+});
+["#q","#stF"].forEach(s => $(s).addEventListener("input", renderGroups));
+function renderThumbs(){
+  const changed = new Set(SENTENCES.map(s=>s[0])), v = window.DECK_VER || "";
+  $("#thumbs").innerHTML = SLIDES.map((t,i)=>`<figure>${changed.has(i+1)?'<span class="chg">기업명 적용</span>':""}<img src="assets/slides/s${i+1}.png?v=${v}" loading="lazy" alt="${esc(t)}" onerror="this.style.visibility='hidden'"><figcaption>${i+1}. ${esc(t)}</figcaption></figure>`).join("");
+  $(".cover").style.backgroundImage = `url(assets/slides/s1.png?v=${v})`;
+}
+function renderAll(){ renderKpis(); renderGroups(); renderPropSel(); }
+renderWeekSel(); renderAll(); renderProposal();
+scanDeck().then(()=>{ renderThumbs(); renderProposal(); }).catch(e=>console.error(e));
+</script>
+</body>
+</html>
