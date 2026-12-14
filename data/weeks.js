@@ -8,6 +8,95 @@
  */
 window.WEEKS = [
   {
+    week: "2026-12-14",
+    label: "2026년 12월 3주차 (12/14 월)",
+    collectedAt: "2026-12-15",
+    emptyHubs: [],
+    note: "지난 7일 안에 새로 확인된 이슈가 드물어 최근 1개월 신호(준공·인증·채용 마감 임박)를 우선했고, 10개 병원을 채울 후보가 부족해 인천자생한방병원에 2곳(CJ대한통운·롯데바이오로직스)을 넣었습니다. 지난주 비었던 평촌자생한의원은 이번 주 채웠지만, 노원·목동·보라매·부천·안산자생한방병원은 이번 주에도 조건에 맞는 신규 이슈를 찾지 못했습니다.",
+    companies: [
+      {
+        id: "samsungsds", hub: "강남", name: "삼성SDS", type: "기업", employees: "1만 명 이상 (추정)",
+        jobs: "장시간 사무(IT) · 물류센터 현장", issueType: "인증", signal: "중",
+        issue: "고용노동부·안전보건공단 '근로자 건강증진활동 우수사업장' 선정 (12/1 보도). 2024년 건강친화기업 인증에 이어 정부 건강 인증 두 가지를 모두 확보, 협력사 임직원까지 건강 프로그램 확대 중",
+        source: "https://zdnet.co.kr/view?no=20261201093527",
+        contact: { dept: "EHS센터(보건) → 홍보팀", phone: "", email: "", note: "보도자료 문의처 또는 공식 홈페이지 경유로 EHS센터 연결 요청", verified: false },
+        hook: "우수사업장 선정 이후에도 이어질 개발·사무직의 거북목·허리 통증과 물류센터 현장 인력의 근골격계 부담 관리"
+      },
+      {
+        id: "hyundai-ulsan", hub: "울산", name: "현대자동차 울산공장 (울산EV공장)", type: "기업", employees: "수만 명 (전사, 추정)",
+        jobs: "완성차 조립 · 도장 · 교대 현장", issueType: "예산·준공", signal: "중",
+        issue: "2조 6천억 원을 들인 울산EV공장 준공식 (12/3). 30년 만의 국내 완성차 신공장, 연간 최대 20만 대 생산, 10월부터 GV90 양산 중",
+        source: "https://ceoscoredaily.com/page/view/2026120311295823980",
+        contact: { dept: "울산공장 안전보건(산업보건) 부서 → 홍보팀", phone: "", email: "", note: "공식 홈페이지 문의 경유", verified: false },
+        hook: "신공장 가동 초기 조립·도장 라인 작업자의 반복 동작과 어깨·허리 부담 관리"
+      },
+      {
+        id: "cjlogistics", hub: "인천", name: "CJ대한통운 (아암해상특송센터)", type: "기업", employees: "수천 명 이상 (추정)",
+        jobs: "물류센터 현장(분류·상하차) · 사무", issueType: "예산·준공", signal: "중",
+        issue: "인천항 아암물류2단지 아암해상특송센터(연면적 약 2.9만㎡, 하루 최대 18만 건 처리) 준공·본격 운영 발표 (11/29). 내년 3월 글로벌 풀필먼트 서비스 계획",
+        source: "https://www.etnews.com/20261127000260",
+        contact: { dept: "안전보건 부서 → 커뮤니케이션(홍보)팀", phone: "", email: "", note: "보도자료 문의처 또는 공식 홈페이지 경유", verified: false },
+        hook: "신규 특송센터 분류·상하차 인력의 허리·어깨 부담 관리, 인천자생한방병원 출강"
+      },
+      {
+        id: "lotte-bio", hub: "인천", name: "롯데바이오로직스 (송도 바이오캠퍼스)", type: "기업", employees: "약 800명 (보도 기준)", relaxed: "800",
+        jobs: "바이오의약품 생산 · 클린룸 교대근무", issueType: "예산·준공", signal: "중",
+        issue: "송도 제1공장(12만 L 규모) 준공식 (11/18), 준공 전날 글로벌 제약사와 위탁생산 계약 체결. 보도상 고용 인력 800여 명",
+        source: "https://zdnet.co.kr/view?no=20261118154558",
+        contact: { dept: "안전보건(EHS) 부서 → 홍보팀", phone: "", email: "", note: "공식 홈페이지 문의 경유. 800명 기준 완화 적용", verified: false },
+        hook: "방진복 착용·장시간 서서 근무하는 클린룸 생산 인력의 척추·어깨 부담 관리"
+      },
+      {
+        id: "nongshim", hub: "평촌", name: "농심 (안양공장)", type: "기업", employees: "약 5,000명 (전사, 추정)",
+        jobs: "식품 생산 · 교대 현장", issueType: "채용", signal: "중",
+        issue: "안양공장(경기 군포) 보건관리자(산업간호사, 정규직·신입 가능) 채용 — 12/22 마감 (게시 시점은 원문 확인 필요)",
+        source: "https://keyzard.cc/views/nb/Nz4vLyYxKi0sOmhlZW1tbGlnZ2xpaWhsaw",
+        contact: { dept: "안양공장 보건관리 담당 → 홍보팀", phone: "", email: "", note: "채용 공고 문의처(인사) 경유로 보건관리 부서 연결 요청", verified: false },
+        hook: "신규 보건관리자 부임에 맞춘 생산직 반복 동작·장시간 서서 근무 부담 관리"
+      },
+      {
+        id: "hanwha-ec", hub: "대전", name: "㈜한화 건설부문 (세종~안성 고속도로 현장)", type: "기업", employees: "수천 명 (추정)",
+        jobs: "건설 현장(중량물·장시간 서서 작업)", issueType: "채용", signal: "중",
+        issue: "세종~안성 고속도로 현장(세종 장군면) 보건관리자(계약직 13개월) 채용 — 12/28 24시 마감",
+        source: "https://freehire.me/jobs/ju-hanhwa-geonseol-sejonganseong-gosogdoro-hyeonjang-bogeon-gwanrija-caeyong-ju-hanhwa-rwestndj",
+        contact: { dept: "현장 보건관리 담당 → 홍보팀", phone: "", email: "", note: "채용 공고 문의처 경유", verified: false },
+        hook: "고속도로 현장 근로자의 중량물 취급·장시간 서서 작업 부담 관리"
+      },
+      {
+        id: "amkor", hub: "광주", name: "앰코테크놀로지코리아 (광주공장)", type: "기업", employees: "수천 명 (추정)",
+        jobs: "반도체 패키징 생산 · 교대근무", issueType: "예산·준공", signal: "약",
+        issue: "광주공장 증축 착공식 (10/19) — 2031년까지 3조 원 투자, 약 2,000명 고용 계획. 공장 4개동 2027년 하반기~2028년 상반기 완공 목표",
+        source: "https://news.mtn.co.kr/article/2026101915433719881",
+        contact: { dept: "광주공장 안전보건 부서 → 홍보", phone: "", email: "", note: "공식 홈페이지 문의 경유. 대규모 신규 채용 전 선제 제안", verified: false },
+        hook: "대규모 신규 채용 인력의 입사 초기부터 시작하는 교대근무자 근골격계 예방 관리"
+      },
+      {
+        id: "hyosung-hi", hub: "창원", name: "효성중공업 (창원공장)", type: "기업", employees: "확인 필요",
+        jobs: "중전기기 생산 · 조립 · 중량물", issueType: "예산·준공", signal: "약",
+        issue: "창원 수출 전용 초고압차단기 신공장(약 1.9만㎡) 준공 (10/16) — 초고압차단기·절연물 생산능력 약 2배 확대",
+        source: "https://biz.sbs.co.kr/amp/article/20000340357",
+        contact: { dept: "창원공장 안전보건 부서 → 홍보", phone: "", email: "", note: "공식 홈페이지 문의 경유", verified: false },
+        hook: "생산 물량 확대로 늘어나는 조립·중량물 작업자의 허리·어깨 부담 관리"
+      },
+      {
+        id: "pajucity", hub: "일산", name: "파주도시공사", type: "공공기관", employees: "1,000명 미만 (지방공기업 예외 적용)",
+        jobs: "시설 운영 현업 · 장시간 사무", issueType: "예산·준공", signal: "약",
+        issue: "임직원 대상 2026년 참여형 근골격계질환 예방 프로그램 운영 (11월 보도, 물리치료사 강의·체형 검사·스트레칭)",
+        source: "http://www.newspeak.kr/news/articleView.html?idxno=927904",
+        contact: { dept: "안전보건 담당 부서 / 홍보 담당", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "올해 시작한 근골격계 예방 프로그램을 내년에 한의 진료·상담까지 넓히는 연간 관리"
+      },
+      {
+        id: "samsung-suwon", hub: "수원", name: "삼성전자 DX부문 (수원사업장)", type: "기업", employees: "10만 명 이상 (전사, 추정)",
+        jobs: "연구개발 · 장시간 사무 · 생산 지원", issueType: "채용", signal: "약",
+        issue: "수원사업장 환경안전(보건) 신입 정규직 채용 공고 — 게시 시점·마감일 원문 확인 필요",
+        source: "https://keyzard.cc/views/nb/Nz4vLyYxKi0sOmhlZW1tbGpoa2huZ2lsZw",
+        contact: { dept: "수원사업장 환경안전(보건) 부서 / 건강센터", phone: "", email: "", note: "삼성전자 DS 기흥캠퍼스(지난주)와 별도 사업장 — 사내 건강센터와 외부 의료진 협력 형태로 제안", verified: false },
+        hook: "연구개발·사무직 임직원의 장시간 앉은 자세로 생기는 거북목·허리 통증 관리"
+      }
+    ]
+  },
+  {
     week: "2026-12-07",
     label: "2026년 12월 2주차 (12/7 월)",
     collectedAt: "2026-12-04",
