@@ -8,6 +8,95 @@
  */
 window.WEEKS = [
   {
+    week: "2026-12-21",
+    label: "2026년 12월 4주차 (12/21 월)",
+    collectedAt: "2026-12-21",
+    emptyHubs: [],
+    note: "연말을 맞아 지자체·지방공기업이 4분기 산업안전보건위원회에서 2027년 안전보건계획을 확정한 소식이 지난 7일 안에 몰려, 이를 가장 강한 신호로 보고 우선했습니다(지방공기업·지자체는 1,000명 미만도 포함). 여수시(광주자생한방병원)와 부산교통공사(부산자생한방병원)는 새 이슈가 생겨 재등장했습니다. 덜 알려진 중견기업 쪽은 새로 확인된 이슈가 드물어 분당·수원자생한방병원에는 신호가 약한 곳을 넣었고, 평촌자생한의원은 제외했습니다.",
+    companies: [
+      {
+        id: "songpa-sisul", hub: "잠실", name: "송파구시설관리공단", type: "공공기관", employees: "1,000명 미만 (지방공기업 예외 적용, 확인 필요)",
+        jobs: "체육·주차·시설 운영 현업 · 장시간 사무", issueType: "예산·준공", signal: "강",
+        issue: "4분기 산업안전보건위원회(12/11)에서 2027년 안전보건관리계획 의결 — 전 사업장 안전점검·위험성평가 내실화, 근로자 건강관리 포함. ISO 45001 인증 2029년까지 연장 (12/16 보도)",
+        source: "https://www.gukjenews.com/news/articleView.html?idxno=3784492",
+        contact: { dept: "안전보건 담당 부서 / 경영지원(홍보)", phone: "", email: "", note: "공단 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "막 의결한 2027년 안전보건관리계획의 근로자 건강관리 항목을 채울 시설 현업 인력 근골격계 관리"
+      },
+      {
+        id: "bucheon-city", hub: "부천", name: "부천시청", type: "지자체", employees: "수천 명 (현업근로자 포함, 추정)",
+        jobs: "도로·환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
+        issue: "2026년 제4분기 산업안전보건위원회(12/16) 개최 — 관리감독자 안전교육·사업장 점검 결과 검토, 2027년 부천시 산업안전보건 추진계획 심의 (12/17 보도)",
+        source: "http://www.yitoday.com/news/articleView.html?idxno=585939",
+        contact: { dept: "행정안전국 산업안전 담당 부서", phone: "", email: "", note: "시청 대표번호로 산업안전보건위원회 주관 부서 연결 요청", verified: false },
+        hook: "2027년 산업안전보건 추진계획에 바로 넣을 수 있는 현업근로자 근골격계 예방 관리"
+      },
+      {
+        id: "daedeok-gu", hub: "대전", name: "대전 대덕구청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
+        jobs: "환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
+        issue: "2026년 4분기 산업안전보건위원회(12/14)에서 2027년 안전·보건관리계획 심의 — 산업재해 제로 목표, 정기 위험성평가·현장 점검·안전보건교육 강화",
+        source: "http://www.gocj.net/news/articleView.html?idxno=155398",
+        contact: { dept: "산업안전보건위원회 주관 부서(안전 담당)", phone: "", email: "", note: "구청 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "산업재해 제로 목표를 받쳐 줄 현업근로자의 허리·어깨 부담 예방 관리"
+      },
+      {
+        id: "ulsan-donggu", hub: "울산", name: "울산 동구청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
+        jobs: "환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
+        issue: "2026년 4분기 산업안전보건위원회(12/17) 개최 — 2027년도 산업안전보건관리 종합계획 수립안 심의, 위험성평가·작업환경측정 지속 추진",
+        source: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2421170",
+        contact: { dept: "산업안전보건 담당 부서", phone: "", email: "", note: "구청 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "2027년 산업안전보건관리 종합계획에 담을 현업근로자 근골격계 예방 관리"
+      },
+      {
+        id: "ganghwa-gun", hub: "인천", name: "인천 강화군청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
+        jobs: "도로·환경·농업 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
+        issue: "4분기 산업안전보건위원회(12/14)에서 2027년 1분기 중점 추진계획 의결 — ISO 45001 인증 추진, 근골격계질환 예방·관리 프로그램 신규 운영, 하반기 현업근로자 건강상담 실시 (12/15 보도)",
+        source: "https://www.kinn.co.kr/news/article.html?no=851752",
+        contact: { dept: "산업안전보건 담당 부서", phone: "", email: "", note: "군청 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "내년에 새로 여는 근골격계질환 예방·관리 프로그램을 한의 진료·상담과 함께 꾸리는 현업근로자 관리"
+      },
+      {
+        id: "yeosu", hub: "광주", name: "여수시청", type: "지자체", employees: "현업근로자 약 1,500명",
+        jobs: "도로·환경·시설 현업직", issueType: "용역", signal: "강",
+        issue: "재등장: 유해요인조사 사후관리로 근골격계질환 예방교육 실시(12/10, 보건소 동의보감홀 — 폼롤러·스트레칭 실습). 참여자들이 지속적인 건강관리 프로그램을 희망 (12/17·19 보도)",
+        source: "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
+        contact: { dept: "안전총괄과 중대재해팀 / 보건소", phone: "", email: "", note: "시청 대표번호로 안전총괄과 중대재해팀 연결 요청", verified: false },
+        hook: "1회성 교육에서 끝내지 않고 참여자가 원한 지속형 건강관리로 잇는 현업근로자 근골격계 관리"
+      },
+      {
+        id: "humetro", hub: "부산", name: "부산교통공사", type: "공공기관", employees: "4,701명 (2024년 12월 기준, 보도)",
+        jobs: "도시철도 운전·차량정비·역무 · 교대근무", issueType: "인증", signal: "중",
+        issue: "재등장: ISO 45001 국제 안전보건 인증 획득(11/19) — 적용 범위를 6개 사업소에서 17개 전 사업장으로 확대, 11/27 인증서 현판식 (12/2 보도)",
+        source: "https://www.joongdo.co.kr/web/view.php?key=20261202010000592",
+        contact: { dept: "안전보건 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "전 사업장으로 넓힌 안전보건경영체계에 맞춘 정비·역무 인력 근골격계 관리"
+      },
+      {
+        id: "gimpo-city", hub: "일산", name: "김포시청", type: "지자체", employees: "확인 필요 (지자체)",
+        jobs: "도로·환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "중",
+        issue: "현업부서 관리감독자·주무관 88명 대상 하반기 정기 안전보건교육(11/26~27) — 근골격계질환 예방·위험성평가 과목 포함 (11/30 보도)",
+        source: "https://www.ggtopnews.com/news/article.html?no=259453",
+        contact: { dept: "현업부서 안전보건 담당", phone: "", email: "", note: "시청 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "관리감독자 교육에서 다룬 근골격계 예방을 현장 근로자 진료·상담으로 이어 가는 관리"
+      },
+      {
+        id: "seongnam-dc", hub: "분당", name: "성남도시개발공사", type: "공공기관", employees: "확인 필요 (지방공기업)",
+        jobs: "체육·주차·지하차도 등 시설 운영 현업 · 장시간 사무", issueType: "인증", signal: "약",
+        issue: "안전보건경영시스템(KOSHA MS) 사후심사 적합 판정 (9/23 보도) — 2007년 지방공기업 최초 KOSHA18001 인증, 찾아가는 건강상담·직무스트레스 프로그램 운영",
+        source: "https://www.1gan.co.kr/news/articleView.html?idxno=404674",
+        contact: { dept: "사장 직속 안전 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "운영 중인 찾아가는 건강상담에 근골격계 항목을 더하는 시설 현업 인력 관리"
+      },
+      {
+        id: "suwon-uc", hub: "수원", name: "수원도시공사", type: "공공기관", employees: "확인 필요 (지방공기업)",
+        jobs: "장사·환경·체육 시설 운영 현업 · 장시간 사무", issueType: "인증", signal: "약",
+        issue: "안전보건공단 근로자 건강증진활동 우수사업장 신규 선정 (1/18 보도) — 평가 항목에 작업 관련 근골격계질환 예방 포함, 원거리 근무자 참여 체계 도입",
+        source: "https://www.joongboo.com/news/articleView.html?idxno=363714619",
+        contact: { dept: "안전보건 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
+        hook: "건강증진 우수사업장 유지 실적으로 쓸 수 있는 현업 인력 근골격계 관리"
+      }
+    ]
+  },
+  {
     week: "2026-12-14",
     label: "2026년 12월 3주차 (12/14 월)",
     collectedAt: "2026-12-15",
