@@ -12,39 +12,71 @@ window.WEEKS = [
     label: "2026년 12월 4주차 (12/21 월)",
     collectedAt: "2026-12-21",
     emptyHubs: [],
-    note: "연말을 맞아 지자체·지방공기업이 4분기 산업안전보건위원회에서 2027년 안전보건계획을 확정한 소식이 지난 7일 안에 몰려, 이를 가장 강한 신호로 보고 우선했습니다(지방공기업·지자체는 1,000명 미만도 포함). 여수시(광주자생한방병원)와 부산교통공사(부산자생한방병원)는 새 이슈가 생겨 재등장했습니다. 덜 알려진 중견기업 쪽은 새로 확인된 이슈가 드물어 분당·수원자생한방병원에는 신호가 약한 곳을 넣었고, 평촌자생한의원은 제외했습니다.",
+    note: "민간 기업 위주로 다시 골랐습니다(누구나 아는 대기업 제외, 평촌자생한의원 제외). 덜 알려진 기업의 새 이슈가 드물어 보건관리자 채용·건강교육·인증 소식을 우선했고, 기업만으로 10곳을 채우지 못해 근골격계 예방 프로그램을 새로 시작한 강화군청(인천)과 여수시청(광주) 2곳을 남기고 강남자생한방병원에 2곳(세아상역·더존비즈온)을 넣었습니다. 코리아인은 500명 기준 완화, 태림페이퍼는 800명 기준 완화 적용.",
     companies: [
       {
-        id: "songpa-sisul", hub: "잠실", name: "송파구시설관리공단", type: "공공기관", employees: "1,000명 미만 (지방공기업 예외 적용, 확인 필요)",
-        jobs: "체육·주차·시설 운영 현업 · 장시간 사무", issueType: "예산·준공", signal: "강",
-        issue: "4분기 산업안전보건위원회(12/11)에서 2027년 안전보건관리계획 의결 — 전 사업장 안전점검·위험성평가 내실화, 근로자 건강관리 포함. ISO 45001 인증 2029년까지 연장 (12/16 보도)",
-        source: "https://www.gukjenews.com/news/articleView.html?idxno=3784492",
-        contact: { dept: "안전보건 담당 부서 / 경영지원(홍보)", phone: "", email: "", note: "공단 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "막 의결한 2027년 안전보건관리계획의 근로자 건강관리 항목을 채울 시설 현업 인력 근골격계 관리"
+        id: "lscfood", hub: "노원", name: "엘에스씨푸드 (노원구 본사)", type: "기업", employees: "약 800~1,300명 (출처별 상이, 확인 필요)",
+        jobs: "단체급식 조리·배식 · 식품 생산 · 장시간 서서 근무", issueType: "채용", signal: "강",
+        issue: "본사(노원구) 안전/보건관리 담당 경력 정규직 채용 — 12/27 마감",
+        source: "https://freehire.me/jobs/eleseussipudeu-anjeon-bogeongwanri-caeyong-ju-eleseussipudeu-rkqrhhdj",
+        contact: { dept: "안전보건 담당 부서 → 인사·총무", phone: "", email: "", note: "채용 공고 문의처 경유로 안전보건 담당 연결 요청", verified: false },
+        hook: "급식 현장 조리·배식 인력의 손목·어깨·허리 반복 부담 관리"
       },
       {
-        id: "bucheon-city", hub: "부천", name: "부천시청", type: "지자체", employees: "수천 명 (현업근로자 포함, 추정)",
-        jobs: "도로·환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
-        issue: "2026년 제4분기 산업안전보건위원회(12/16) 개최 — 관리감독자 안전교육·사업장 점검 결과 검토, 2027년 부천시 산업안전보건 추진계획 심의 (12/17 보도)",
-        source: "http://www.yitoday.com/news/articleView.html?idxno=585939",
-        contact: { dept: "행정안전국 산업안전 담당 부서", phone: "", email: "", note: "시청 대표번호로 산업안전보건위원회 주관 부서 연결 요청", verified: false },
-        hook: "2027년 산업안전보건 추진계획에 바로 넣을 수 있는 현업근로자 근골격계 예방 관리"
+        id: "taerim", hub: "안산", name: "태림페이퍼 (안산 본사·공장)", type: "기업", employees: "확인 필요 (계열사 태림포장 942명, 2026.6 기준)", relaxed: "800",
+        jobs: "제지 생산 · 교대 현장 · 중량물 취급", issueType: "예산·준공", signal: "강",
+        issue: "11월부터 12월까지 전국 사업장에서 전 임직원 대상 근육·관절 부담을 줄이는 '현장 자기관리' 건강교육 18회 실시 (12/17 보도, 글로벌세아그룹 계열)",
+        source: "https://www.insight.co.kr/news/586429",
+        contact: { dept: "안전보건 부서 → 그룹 홍보", phone: "", email: "", note: "공식 홈페이지 문의 경유", verified: false },
+        hook: "올해 시작한 현장 자기관리 교육을 한의 진료·상담까지 잇는 제지 현장 근골격계 관리"
       },
       {
-        id: "daedeok-gu", hub: "대전", name: "대전 대덕구청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
-        jobs: "환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
-        issue: "2026년 4분기 산업안전보건위원회(12/14)에서 2027년 안전·보건관리계획 심의 — 산업재해 제로 목표, 정기 위험성평가·현장 점검·안전보건교육 강화",
-        source: "http://www.gocj.net/news/articleView.html?idxno=155398",
-        contact: { dept: "산업안전보건위원회 주관 부서(안전 담당)", phone: "", email: "", note: "구청 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "산업재해 제로 목표를 받쳐 줄 현업근로자의 허리·어깨 부담 예방 관리"
+        id: "sae-a", hub: "강남", name: "세아상역 (강남 본사)", type: "기업", employees: "확인 필요",
+        jobs: "장시간 사무 · 의류 생산 관리", issueType: "예산·준공", signal: "강",
+        issue: "사무직 근골격계 질환 예방을 위해 격주 목요일 점심시간 전문 강사 '스트레칭 타임' 운영 (12/17 보도, 글로벌세아그룹 임직원 건강·복지 확대)",
+        source: "https://biz.heraldcorp.com/article/10971389",
+        contact: { dept: "인사·총무(복지) 담당 → 그룹 홍보", phone: "", email: "", note: "공식 홈페이지 문의 경유", verified: false },
+        hook: "스트레칭 타임에 더해 사무직의 거북목·허리 통증을 한의 진료로 관리"
       },
       {
-        id: "ulsan-donggu", hub: "울산", name: "울산 동구청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
-        jobs: "환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "강",
-        issue: "2026년 4분기 산업안전보건위원회(12/17) 개최 — 2027년도 산업안전보건관리 종합계획 수립안 심의, 위험성평가·작업환경측정 지속 추진",
-        source: "https://www.webeconomy.co.kr/news/articleView.html?idxno=2421170",
-        contact: { dept: "산업안전보건 담당 부서", phone: "", email: "", note: "구청 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "2027년 산업안전보건관리 종합계획에 담을 현업근로자 근골격계 예방 관리"
+        id: "douzone", hub: "강남", name: "더존비즈온 (서울 을지로 사옥)", type: "기업", employees: "1,000명 이상 (추정, 확인 필요)",
+        jobs: "장시간 사무(소프트웨어 개발·고객지원)", issueType: "인증", signal: "중",
+        issue: "안전보건경영시스템 국제표준 ISO 45001 신규 인증, ISO 14001 재인증 (12/4 보도, 유효기간 3년)",
+        source: "https://www.specialtimes.co.kr/news/articleView.html?idxno=493909",
+        contact: { dept: "안전보건 담당 부서 → 홍보팀", phone: "", email: "", note: "공식 홈페이지 문의 경유. 본사는 춘천(강촌)", verified: false },
+        hook: "ISO 45001 인증 이후 개발·고객지원 인력의 장시간 앉은 자세 부담 관리"
+      },
+      {
+        id: "lamresearch-kr", hub: "수원", name: "램리서치코리아 (용인·오산)", type: "기업", employees: "약 700~1,300명 (출처별 상이, 확인 필요)",
+        jobs: "반도체 장비 제조·설치 · 클린룸 현장 · 사무", issueType: "인증", signal: "약",
+        issue: "보건복지부 건강친화기업 인증 및 장관 표창 (반도체 장비 업계 유일) — 근골격계 질환 예방 체계·스트레칭 지원 등이 평가됨 (보도 시점 원문 확인 필요)",
+        source: "https://www.digitaltoday.co.kr/en/view/10904/lam-research-korea-wins-health-friendly-company-certification-and-ministerial-commendation",
+        contact: { dept: "EHS(보건) 부서 → 홍보", phone: "", email: "", note: "공식 홈페이지 문의 경유", verified: false },
+        hook: "건강친화기업 인증 이후 장비 설치·클린룸 현장 인력까지 넓히는 근골격계 관리"
+      },
+      {
+        id: "techgen", hub: "천안", name: "테크젠 (서산공장)", type: "기업", employees: "1,348명 (국민연금 기준, 서산공장 517명)",
+        jobs: "제조 생산 · 교대 현장", issueType: "채용", signal: "강",
+        issue: "서산공장 보건관리자(신입·계약직, 간호사 면허) 채용 — 12/21 마감. 서산 안전운영 신입도 함께 채용",
+        source: "https://keyzard.cc/views/nb/Nz4vLyYxKi0sOmhlZW1ta2puaG9qbm9saQ",
+        contact: { dept: "서산공장 안전보건 담당", phone: "", email: "", note: "채용 공고 문의처 경유. 서산은 천안자생한방병원이 가장 가까움", verified: false },
+        hook: "새 보건관리자 부임에 맞춘 교대 생산직의 반복 동작·허리 부담 관리"
+      },
+      {
+        id: "lineconst", hub: "잠실", name: "라인건설 (라인그룹)", type: "기업", employees: "확인 필요",
+        jobs: "건설 현장(중량물·장시간 서서 작업)", issueType: "채용", signal: "강",
+        issue: "2026년 하반기 라인그룹 현장 보건관리자 정규직 채용 (근무지 경기 남양주) — 12/27 마감",
+        source: "https://freehire.me/jobs/2026nyeondo-habangi-raingeurub-bogeongwanrija-hyeonjang-jeonggyujig-caeyong-ju-raingeonseol-zquypa4f",
+        contact: { dept: "현장 보건관리 담당 → 인사", phone: "", email: "", note: "채용 공고 문의처 경유. 남양주 현장은 잠실자생한방병원 연계", verified: false },
+        hook: "건설 현장 근로자의 중량물 취급·장시간 서서 작업 부담 관리"
+      },
+      {
+        id: "koreain", hub: "보라매", name: "코리아인 (금천구 가산동 본사)", type: "기업", employees: "약 200~800명 (출처별 상이, 확인 필요)", relaxed: "500",
+        jobs: "건설 현장 · 장시간 사무", issueType: "채용", signal: "중",
+        issue: "본사 안전보건관리 담당자 경력직 정규직 채용 (11/26 게시, 12/26 마감)",
+        source: "https://freehire.me/jobs/geumceongu-junggyeongieob-anjeonbogeongwanri-damdangja-gyeongryeogjig-caeyong-ju-koriain-xrk5dxss",
+        contact: { dept: "안전보건관리 담당 → 인사", phone: "", email: "", note: "채용 공고 문의처 경유", verified: false },
+        hook: "현장·사무 인력의 허리·어깨 부담을 새 안전보건 담당자와 함께 관리"
       },
       {
         id: "ganghwa-gun", hub: "인천", name: "인천 강화군청", type: "지자체", employees: "1,000명 미만 (지자체 예외 적용, 확인 필요)",
@@ -61,38 +93,6 @@ window.WEEKS = [
         source: "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
         contact: { dept: "안전총괄과 중대재해팀 / 보건소", phone: "", email: "", note: "시청 대표번호로 안전총괄과 중대재해팀 연결 요청", verified: false },
         hook: "1회성 교육에서 끝내지 않고 참여자가 원한 지속형 건강관리로 잇는 현업근로자 근골격계 관리"
-      },
-      {
-        id: "humetro", hub: "부산", name: "부산교통공사", type: "공공기관", employees: "4,701명 (2024년 12월 기준, 보도)",
-        jobs: "도시철도 운전·차량정비·역무 · 교대근무", issueType: "인증", signal: "중",
-        issue: "재등장: ISO 45001 국제 안전보건 인증 획득(11/19) — 적용 범위를 6개 사업소에서 17개 전 사업장으로 확대, 11/27 인증서 현판식 (12/2 보도)",
-        source: "https://www.joongdo.co.kr/web/view.php?key=20261202010000592",
-        contact: { dept: "안전보건 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "전 사업장으로 넓힌 안전보건경영체계에 맞춘 정비·역무 인력 근골격계 관리"
-      },
-      {
-        id: "gimpo-city", hub: "일산", name: "김포시청", type: "지자체", employees: "확인 필요 (지자체)",
-        jobs: "도로·환경·시설 현업직 · 장시간 사무", issueType: "예산·준공", signal: "중",
-        issue: "현업부서 관리감독자·주무관 88명 대상 하반기 정기 안전보건교육(11/26~27) — 근골격계질환 예방·위험성평가 과목 포함 (11/30 보도)",
-        source: "https://www.ggtopnews.com/news/article.html?no=259453",
-        contact: { dept: "현업부서 안전보건 담당", phone: "", email: "", note: "시청 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "관리감독자 교육에서 다룬 근골격계 예방을 현장 근로자 진료·상담으로 이어 가는 관리"
-      },
-      {
-        id: "seongnam-dc", hub: "분당", name: "성남도시개발공사", type: "공공기관", employees: "확인 필요 (지방공기업)",
-        jobs: "체육·주차·지하차도 등 시설 운영 현업 · 장시간 사무", issueType: "인증", signal: "약",
-        issue: "안전보건경영시스템(KOSHA MS) 사후심사 적합 판정 (9/23 보도) — 2007년 지방공기업 최초 KOSHA18001 인증, 찾아가는 건강상담·직무스트레스 프로그램 운영",
-        source: "https://www.1gan.co.kr/news/articleView.html?idxno=404674",
-        contact: { dept: "사장 직속 안전 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "운영 중인 찾아가는 건강상담에 근골격계 항목을 더하는 시설 현업 인력 관리"
-      },
-      {
-        id: "suwon-uc", hub: "수원", name: "수원도시공사", type: "공공기관", employees: "확인 필요 (지방공기업)",
-        jobs: "장사·환경·체육 시설 운영 현업 · 장시간 사무", issueType: "인증", signal: "약",
-        issue: "안전보건공단 근로자 건강증진활동 우수사업장 신규 선정 (1/18 보도) — 평가 항목에 작업 관련 근골격계질환 예방 포함, 원거리 근무자 참여 체계 도입",
-        source: "https://www.joongboo.com/news/articleView.html?idxno=363714619",
-        contact: { dept: "안전보건 담당 부서 / 홍보", phone: "", email: "", note: "공사 대표번호로 안전보건 담당 연결 요청", verified: false },
-        hook: "건강증진 우수사업장 유지 실적으로 쓸 수 있는 현업 인력 근골격계 관리"
       }
     ]
   },
