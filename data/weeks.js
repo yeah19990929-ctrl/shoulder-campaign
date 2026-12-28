@@ -10,6 +10,95 @@
  */
 window.WEEKS = [
   {
+    week: "2026-12-28",
+    label: "2026년 12월 5주차 (12/28 월)",
+    collectedAt: "2026-12-29",
+    emptyHubs: [],
+    note: "10곳 모두 민간 기업으로, 최근 1개월 안에 확인된 보건관리자 채용 공고와 근로자 건강증진 우수사업장 선정 소식을 기준으로 골랐습니다(누구나 아는 대기업·평촌자생한의원 제외, 병원마다 1곳). 1,000명 이상만으로 10곳을 채우지 못해 선진운수·현대성우캐스팅은 800명, 리노공업·동경·에스제이지세종은 500명 기준 완화를 적용했습니다. 에스엘은 천안공장의 새 이슈로 재등장했습니다.",
+    companies: [
+      {
+        id: "samkoo", hub: "강남", name: "삼구아이앤씨 (서울 중구 본사)", type: "기업", employees: "13,065명 (사람인, 국민연금 기준)",
+        jobs: "시설관리 · 미화 · 물류 · 생산 지원(장시간 서서 근무·반복 작업)", issueType: "채용", signal: "중",
+        issue: "고객사 사업장에 배치할 보건관리자를 잇달아 채용 중 — SK하이닉스 이천캠퍼스(1/7 마감), 용인캠퍼스(12/17 등록, 채용 시 마감), 현대아울렛 가든파이브점(2027년 근무, 상시채용)",
+        source: "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55785192",
+        contact: { dept: "본사 안전보건 담당 부서 → 인사·홍보", phone: "1588-2239", email: "", note: "대표번호(공식 홈페이지, 02-828-3939도 가능). 이메일은 찾지 못함. 근무지가 고객사 사업장이라 본사와 먼저 협의하고, 지방 사업장은 인근 자생한방병원 연계", verified: false, official: true, web: "https://www.samkoo.com" },
+        hook: "전국 고객사 현장에서 일하는 미화·시설·생산 지원 인력의 허리·어깨 반복 부담 관리"
+      },
+      {
+        id: "tym", hub: "대전", name: "티와이엠 TYM (옥천공장)", type: "기업", employees: "약 1,100명 (전사, 기업정보 사이트 기준)",
+        jobs: "트랙터 등 농기계 조립 · 중량물 취급", issueType: "채용", signal: "강",
+        issue: "옥천공장 안전경영팀 보건관리자 채용 — 12/28 게시, 마감은 잡코리아 1/9·사람인 1/27로 다르게 표기됨(확인 필요)",
+        source: "https://www.jobkorea.co.kr/Recruit/GI_Read/50337900",
+        contact: { dept: "옥천공장 안전경영팀", phone: "1588-4533", email: "", note: "고객케어센터 번호(공식 홈페이지) — 옥천공장 안전경영팀 연결 요청. 서울 본사는 02-3014-2800(기업정보 사이트 등 기재, 확인 필요). 이메일은 찾지 못함. 옥천은 대전자생한방병원이 가까움", verified: false, official: true, web: "https://tym.world/ko" },
+        hook: "새 보건관리자 부임에 맞춘 농기계 조립 작업자의 중량물 취급·허리 부담 관리"
+      },
+      {
+        id: "leeno", hub: "부산", name: "리노공업 (강서구 미음산단)", type: "기업", employees: "715명 (사람인, 국민연금 기준)", relaxed: "500",
+        jobs: "반도체 검사용 핀·소켓 정밀 생산 · 반복 조립·검사", issueType: "채용", signal: "강",
+        issue: "보건관리자(산업보건) 정규직 채용 — 12/28 공고 갱신, 1/15 마감",
+        source: "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55941407",
+        contact: { dept: "산업보건 담당 → 인사·총무", phone: "051-831-3232", email: "leeno@leeno.co.kr", note: "대표번호·대표 이메일(공식 홈페이지). 산업보건 담당 연결 요청", verified: false, official: true, web: "https://leeno.com/kr/" },
+        hook: "미세 부품을 다루는 정밀 조립·검사 인력의 목·어깨·손목 부담 관리"
+      },
+      {
+        id: "slcorp", hub: "천안", name: "에스엘 (천안공장)", type: "기업", employees: "5,248명 (전사, 잡코리아 2026.6.30 기준)",
+        jobs: "자동차 램프 생산 · 조립 · 교대근무", issueType: "인증", signal: "강",
+        issue: "재등장: 천안공장이 안전보건공단 충남지역본부 근로자 건강증진활동 우수사업장으로 선정돼 12/23 선정서를 받음 — 노사가 함께 추진체계를 만들고 사업장 특성에 맞춘 프로그램을 운영한 점이 평가됨",
+        source: "https://www.safetynews.co.kr/news/articleView.html?idxno=252268",
+        contact: { dept: "천안공장 안전보건 부서 → 홍보", phone: "053-856-8511", email: "", note: "대구 본사 대표번호(공식 홈페이지) — 천안공장 안전보건 부서 연결 요청. 천안공장 직통번호와 이메일은 찾지 못함", verified: false, official: true, web: "https://www.slworld.com" },
+        hook: "건강증진 우수사업장 선정을 다음 단계로 잇는 램프 조립 라인의 목·어깨·허리 부담 관리"
+      },
+      {
+        id: "dongkyung", hub: "노원", name: "동경 (송추가마골 운영, 양주 본사)", type: "기업", employees: "501~1,000명 (잡코리아 기재)", relaxed: "500",
+        jobs: "외식 매장 조리·홀 서비스 · 장시간 서서 근무", issueType: "채용", signal: "강",
+        issue: "안전관리자·보건관리자 경력직 채용 — 12/28 게시, 1/28 마감(채용 시 조기 마감)",
+        source: "https://www.jobkorea.co.kr/Recruit/GI_Read/50605552",
+        contact: { dept: "안전보건 담당 → 인사·총무", phone: "031-826-3311", email: "", note: "본사와 주소가 같은 송추가마골 본관 매장 번호(브랜드 홈페이지 매장 안내) — 본사 인사·총무 연결 요청. 본사 대표번호와 이메일은 찾지 못함", verified: false, official: true, web: "http://dong-kyung.com" },
+        hook: "불판과 식기를 나르고 오래 서서 일하는 조리·홀 인력의 손목·허리 부담 관리"
+      },
+      {
+        id: "sunjin-bus", hub: "일산", name: "선진운수 (은평구 본사)", type: "기업", employees: "825명 (잡코리아 2025.12.31 기준, 국민연금 기준은 503명)", relaxed: "800",
+        jobs: "시내버스 운전(장시간 앉은 자세·진동) · 차량 정비", issueType: "채용", signal: "강",
+        issue: "보건관리자 채용 — 12/22 공고 갱신, 2/20 마감",
+        source: "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55901455",
+        contact: { dept: "안전보건 담당 → 총무", phone: "02-355-9480", email: "", note: "대표번호(사업자정보 사이트 기재, 확인 필요). 공식 홈페이지는 조사 시점에 접속되지 않음. 이메일은 찾지 못함", verified: false, official: false, web: "http://www.sunjinwoonsu.co.kr" },
+        hook: "하루 종일 앉아 운전하는 버스 승무원의 허리·목 부담 관리"
+      },
+      {
+        id: "thektec", hub: "인천", name: "더케이텍 (인천 영종 물류 현장)", type: "기업", employees: "약 4,900명 이상 (국민연금 기준, 잡코리아는 10,001명 이상으로 기재)",
+        jobs: "물류 · 생산 지원 · 판매 · 콜센터(인력 도급·파견)", issueType: "채용", signal: "강",
+        issue: "인천 영종구 글로벌 물류기업에서 일할 HSE 담당자(보건관리자, 육아휴직 대체 13개월) 채용 — 12/28 게시, 상시채용",
+        source: "https://www.jobkorea.co.kr/Recruit/GI_Read/50607641",
+        contact: { dept: "본사 안전보건 담당 → 인사·홍보", phone: "1577-1986", email: "inquiry@k-tec.co.kr", note: "대표번호·대표 이메일(공식 홈페이지). 본사는 서울 서초구. 공고에 고객사 이름은 나오지 않아 근무 사업장 확인 필요", verified: false, official: true, web: "https://www.k-tec.co.kr" },
+        hook: "공항 물류 현장에서 화물을 들고 옮기는 인력의 허리·어깨 부담 관리"
+      },
+      {
+        id: "joeun-system", hub: "목동", name: "조은시스템 (영등포 본사)", type: "기업", employees: "약 2,200~3,700명 (출처별 상이)",
+        jobs: "보안·경비 · 시설관리 · 교대근무", issueType: "채용", signal: "중",
+        issue: "본사 안전·보건 관리자(시니어·주니어) 정규직 채용 — 12/17 게시, 1/15 마감",
+        source: "https://www.jobkorea.co.kr/Recruit/GI_Read/50557781",
+        contact: { dept: "본사 안전보건 담당 → 인사·총무", phone: "02-2122-7500", email: "master@joeun.com", note: "대표번호·대표 이메일(공식 홈페이지). 안전보건 담당 연결 요청", verified: false, official: true, web: "http://www.joeun.com" },
+        hook: "오래 서서 교대로 근무하는 보안·시설관리 인력의 허리·다리 부담 관리"
+      },
+      {
+        id: "sjg-sejong", hub: "울산", name: "에스제이지세종 (울산 북구 본사)", type: "기업", employees: "597명 (잡코리아 2026.6.30 기준)", relaxed: "500",
+        jobs: "자동차 배기 부품 생산 · 중량물 취급", issueType: "인증", signal: "중",
+        issue: "안전보건공단 울산지역본부 근로자 건강증진활동 우수사업장 선정 (12/8 보도) — 외부 전문기관과 함께 근골격계 건강관리·생활습관 개선 프로그램을 운영한 점이 평가됨",
+        source: "https://www.safetynews.co.kr/news/articleView.html?idxno=252002",
+        contact: { dept: "안전보건 부서 → 총무·홍보", phone: "052-219-1699", email: "", note: "대표번호(기업정보 사이트 기재, 확인 필요). 공식 홈페이지에는 전화번호가 없고 이메일도 찾지 못함. 이미 외부 전문기관과 협력 중이므로 보완 프로그램으로 제안", verified: false, official: false, web: "https://sjg-sejong.com" },
+        hook: "이미 운영 중인 근골격계 프로그램에 한의 진료·상담을 더하는 생산직 건강 관리"
+      },
+      {
+        id: "hdsw-casting", hub: "청주", name: "현대성우캐스팅 (충주공장)", type: "기업", employees: "840명 (잡코리아 2026.4.8 기준)", relaxed: "800",
+        jobs: "자동차 주조 부품 생산 · 고온 현장 · 중량물 취급", issueType: "채용", signal: "중",
+        issue: "충주공장 환경안전팀 보건 담당(과장급) 수시채용 — 12/11 게시, 12/31 마감(채용 시 조기 마감)",
+        source: "https://www.jobkorea.co.kr/Recruit/GI_Read/50524093",
+        contact: { dept: "충주공장 환경안전팀 → 인사", phone: "02-2189-5300", email: "", note: "서울 본사 대표번호(공식 홈페이지) — 충주공장 환경안전팀 연결 요청. 이메일은 찾지 못함. 현대성우홀딩스 계열사. 충주는 청주자생한방병원 연계", verified: false, official: true, web: "http://www.hdswcasting.co.kr" },
+        hook: "주조 현장에서 무거운 부품을 반복해 다루는 작업자의 허리·어깨 부담 관리"
+      }
+    ]
+  },
+  {
     week: "2026-12-21",
     label: "2026년 12월 4주차 (12/21 월)",
     collectedAt: "2026-12-21",
