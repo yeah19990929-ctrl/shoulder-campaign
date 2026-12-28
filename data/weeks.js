@@ -45,7 +45,7 @@ window.WEEKS = [
         jobs: "자동차 램프 생산 · 조립 · 교대근무", issueType: "인증", signal: "강",
         issue: "재등장: 천안공장이 안전보건공단 충남지역본부 근로자 건강증진활동 우수사업장으로 선정돼 12/23 선정서를 받음 — 노사가 함께 추진체계를 만들고 사업장 특성에 맞춘 프로그램을 운영한 점이 평가됨",
         source: "https://www.safetynews.co.kr/news/articleView.html?idxno=252268",
-        contact: { dept: "천안공장 안전보건 부서 → 홍보", phone: "053-856-8511", email: "", note: "대구 본사 대표번호(공식 홈페이지) — 천안공장 안전보건 부서 연결 요청. 천안공장 직통번호와 이메일은 찾지 못함", verified: false, official: true, web: "https://www.slworld.com" },
+        contact: { dept: "천안공장 안전보건 부서 → 홍보", phone: "041-555-8511", email: "", note: "천안공장 번호(공식 홈페이지) — 안전보건 부서 연결 요청. 대구 본사는 053-856-8511. 이메일은 찾지 못함", verified: false, official: true, web: "https://www.slworld.com" },
         hook: "건강증진 우수사업장 선정을 다음 단계로 잇는 램프 조립 라인의 목·어깨·허리 부담 관리"
       },
       {
